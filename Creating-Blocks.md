@@ -1,8 +1,3 @@
-
-### Creating Blocks
-
-# Creating Blocks
-
 Blocks are segments of the task that contain specific instructions and stimuli. They are defined in the `blocks.json` file.
 
 ## Block Parameters
