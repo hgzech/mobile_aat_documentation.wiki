@@ -1,12 +1,17 @@
+# Creating Blocks
+
 Blocks are segments of the task that contain specific instructions and stimuli. They are defined in the `blocks.json` file.
 
 ## Block Parameters
 
 - **instructions**: Instructions for the participant.
-- **pull**: Stimuli to be pulled (approached).
-- **push**: Stimuli to be pushed (avoided).
-- **give_feedback**: Whether to give feedback after each trial.
-- **non_repeat**: Ensures certain stimuli are not repeated within the same session.
+- **pull**: Stimuli to be pulled (approached). Contains:
+  - **from**: The stimulus set from which to select stimuli.
+  - **pick**: The number of stimuli to select from the specified set.
+  - **repeat** (optional): The number of times to repeat the selected stimuli within the block.
+- **push**: Stimuli to be pushed (avoided). Contains the same structure as `pull`.
+- **give_feedback**: Whether to give feedback after each trial (`true` or `false`).
+- **non_repeat**: Ensures certain stimuli are not repeated within the same session. Specifies other blocks whose stimuli should not overlap with the current block's stimuli.
 
 ## Example (blocks.json)
 
