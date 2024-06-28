@@ -6,24 +6,6 @@ This page describes the folder structure used for creating and running experimen
 
 The folder structure organizes all the necessary files for defining and running the experiments. Below is an overview of the structure and the purpose of each file and folder.
 
-├── src
-│   ├── controller
-│   │   ├── **/*.css
-│   ├── views
-│   ├── model
-│   ├── index.js
-├── public
-│   ├── css
-│   │   ├── **/*.css
-│   ├── images
-│   ├── js
-│   ├── index.html
-├── dist (or build
-├── node_modules
-├── package.json
-├── package-lock.json
-└── .gitignore
-
 ## Structure
 
 project-root/
