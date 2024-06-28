@@ -1,5 +1,3 @@
-
-### Creating Blocks
 ```markdown
 # Creating Blocks
 
