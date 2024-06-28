@@ -1,5 +1,3 @@
-# Folder Structure
-
 This page describes the folder structure used for creating and running experiments in the mobile AAT.
 
 ## Overview
